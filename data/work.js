@@ -1,6 +1,27 @@
 export const workExperiences = [
   {
     title: "Senior Back End Developer",
+    company: "Beymen",
+    date: "23/11/26 - Present",
+    location: "Istanbul, Turkey",
+    details: [
+      "Developing and maintaining .NET microservices for Beymen’s Post-Checkout domain, covering the entire order lifecycle from payment processing and order creation to delivery and returns. Responsibilities include payment integrations, fraud prevention, order management, cancellations, refunds, marketplace orders, loyalty integrations, and contactless in-store payments.",
+    ],
+    technologies: [
+      "ASP.NET Core",
+      "Microsoft SQL Server",
+      "Entity Framework Core",
+      "Dapper",
+      "RabbitMQ",
+      "MassTransit",
+      "Redis",
+      "Azure DevOps",
+      "Datadog",
+      "Kibana",
+    ],
+  },
+  {
+    title: "Senior Back End Developer",
     company: "Getir",
     companyLogo: "/img/getir-logo.jpeg",
     date: "22/02/24 - 21/09/26",

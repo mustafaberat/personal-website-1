@@ -25,8 +25,8 @@ export default function SiteHead({
     jobTitle: "Senior Software Engineer",
     worksFor: {
       "@type": "Organization",
-      name: "ARU SOFT",
-      url: "https://arusoft.vercel.app/",
+      name: "Beymen",
+      url: "https://www.beymen.com/",
     },
     sameAs: socialLinks.map((link) => link.href),
   };

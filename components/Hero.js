@@ -7,15 +7,7 @@ export default function Hero() {
       <div className="container">
         <h1 className="name-surname">MUSTAFA BERAT ARU</h1>
         <p className="my-title">
-          Senior Software Engineer at{" "}
-          <a
-            href="https://arusoft.vercel.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="my-title-company"
-          >
-            ARU SOFT
-          </a>
+          Senior Software Engineer at Beymen
         </p>
         <SocialMedia />
         <a href={`mailto:${EMAIL}`} className="mailforhomepage">
