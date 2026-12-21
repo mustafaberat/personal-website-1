@@ -2,6 +2,7 @@ export const workExperiences = [
   {
     title: "Senior Back End Developer",
     company: "Beymen",
+    companyLogo: "/img/beymen_logo.jpeg",
     date: "23/11/26 - Present",
     location: "Istanbul, Turkey",
     details: [
